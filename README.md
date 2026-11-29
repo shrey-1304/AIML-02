@@ -43,7 +43,7 @@ was used instead of NIH/CheXpert (those loaders are still in `medimg/data/prepar
 
 ## 
 
-## \## Model artifacts and DVC
+## \## Model Artifacts and DVC
 
 ## 
 
@@ -59,65 +59,11 @@ was used instead of NIH/CheXpert (those loaders are still in `medimg/data/prepar
 
 ## trained\_models/cls\_best.pt.dvc
 
-## ```
-
-## 
-
-## \### Retrieve pretrained models
-
-## 
-
-## After cloning the repository:
-
-## 
-
-## ```bash
-
-## pip install "dvc\[gdrive]"
-
-## dvc pull
-
-## ```
-
-## 
-
-## This retrieves the DVC-tracked model artifacts into their expected local paths.
-
-## 
-
-## \*\*Important:\*\*
-
-## \- GitHub stores source code, documentation and DVC metadata.
-
-## \- Google Drive stores the actual model artifacts.
-
-## \- DVC remote access requires appropriate Google Drive authentication.
-
-## \- No model retraining is required to retrieve an existing checkpoint.
-
-## 
-
-## \### Model tracking
-
-## 
-
-## To track an existing model checkpoint:
-
-## 
-
-## ```bash
-
-## dvc add trained\_models/cls\_best.pt
-
-## dvc push
-
-## ```
-
-## 
-
 Commit the generated `.dvc` pointer file to Git, not the model binary.
-Quick start
 ---
+---
+
+## Quick start
 
 ```bash
 python -m venv .venv \\\&\\\& source .venv/bin/activate
