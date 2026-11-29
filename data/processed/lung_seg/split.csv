@@ -1,0 +1,192 @@
+image,patient_id,license,split
+1-s2.0-S0140673620303706-fx1_lrg.png,11,,train
+1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-000-fig1a.png,112,,train
+1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-000-fig1b.png,112,,train
+1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-001-fig2a.png,113,,train
+1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-001-fig2b.png,113,,train
+1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-002-fig3a.png,114,,train
+1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-002-fig3b.png,114,,train
+1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-003-fig4a.png,115,,train
+1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-003-fig4b.png,115,,train
+16630_2_2.png,217,CC BY-NC-SA 4.0,train
+16654_1_1.png,179,CC BY-NC-SA 4.0,train
+16654_2_1.png,179,CC BY-NC-SA 4.0,train
+16654_4_1.png,179,CC BY-NC-SA 4.0,train
+16660_1_1.png,178,CC BY-NC-SA 4.0,train
+16660_2_1.png,178,CC BY-NC-SA 4.0,train
+16660_3_1.png,178,CC BY-NC-SA 4.0,train
+16660_4_1.png,178,CC BY-NC-SA 4.0,train
+16660_5_1.png,178,CC BY-NC-SA 4.0,train
+16663_1_1.png,177,CC BY-NC-SA 4.0,train
+16664_1_1.png,184,CC BY-NC-SA 4.0,train
+16672_1_1.png,182,CC BY-NC-SA 4.0,train
+16673_2_1.png,197,CC BY-NC-SA 4.0,train
+16674_1_1.png,181,CC BY-NC-SA 4.0,train
+16691_1_1.png,180,CC BY-NC-SA 4.0,train
+16706_1_1.png,199,CC BY-NC-SA 4.0,train
+16708_1_1.png,198,CC BY-NC-SA 4.0,train
+16708_4_1.png,198,CC BY-NC-SA 4.0,train
+16708_5_1.png,198,CC BY-NC-SA 4.0,train
+16724_1_1.png,197,CC BY-NC-SA 4.0,train
+16744_1_1.png,216,CC BY-NC-SA 4.0,val
+16745_3_1.png,211,CC BY-NC-SA 4.0,train
+16745_4_1.png,212,CC BY-NC-SA 4.0,val
+16745_5_1.png,213,CC BY-NC-SA 4.0,train
+16745_6_1.png,214,CC BY-NC-SA 4.0,train
+16747_1_1.png,206,CC BY-NC-SA 4.0,train
+16747_2_1.png,206,CC BY-NC-SA 4.0,train
+16747_3_1.png,206,CC BY-NC-SA 4.0,train
+16751_3_2.png,207,CC BY-NC-SA 4.0,train
+16751_3_3.png,207,CC BY-NC-SA 4.0,train
+2-chest-filmc.png,193,,train
+23E99E2E-447C-46E5-8EB2-D35D12473C39.png,40,,train
+41591_2020_819_Fig1_HTML.webp-day10.png,73,,val
+41591_2020_819_Fig1_HTML.webp-day5.png,73,,val
+4ad30bc6-2da0-4f84-bc9b-62acabfd518a.annot.original.png,148,,val
+67d668e570c242404ba82c7cbe2ca8f2-0015-0.png,191,listed as authorized for everyone,train
+67d668e570c242404ba82c7cbe2ca8f2-05be-0.png,191,listed as authorized for everyone,train
+6b3bdbc31f65230b8cdcc3cef5f8ba8a-40ac-0.png,189,listed as authorized for everyone,val
+7-fatal-covid19.png,195,,train
+7EF28E12-F628-4BEC-A8C5-E6277C2E4F60.png,72,,train
+88de9d8c39e946abd495b37cd07d89e5-0666-0.png,190,listed as authorized for everyone,val
+88de9d8c39e946abd495b37cd07d89e5-2ee6-0.png,190,listed as authorized for everyone,val
+88de9d8c39e946abd495b37cd07d89e5-6531-0.png,190,listed as authorized for everyone,val
+AR-1.png,192,,train
+AR-2.png,192,,train
+ARDSSevere.png,5,CC BY-SA,train
+X-ray_of_cyst_in_pneumocystis_pneumonia_1.png,103,CC BY,train
+acute-respiratory-distress-syndrome-ards-1.png,25,CC BY-NC-SA,train
+acute-respiratory-distress-syndrome-ards.png,26,CC BY-NC-SA,train
+ae6c954c0039de4b5edee53865ffee43-e6c8-0.png,188,listed as authorized for everyone,val
+ajr.20.23034.pdf-001.png,185,,train
+ajr.20.23034.pdf-003.png,185,,train
+all14238-fig-0001-m-b.png,57,,train
+all14238-fig-0001-m-c.png,57,,train
+all14238-fig-0002-m-e.png,58,,train
+all14238-fig-0002-m-f.png,58,,train
+ards-secondary-to-tiger-snake-bite.png,27,CC BY-NC-SA,train
+aspiration-pneumonia-5-day0.png,91,CC BY-NC-SA,val
+aspiration-pneumonia-5-day10.png,91,CC BY-NC-SA,val
+aspiration-pneumonia-5-day27.png,91,CC BY-NC-SA,val
+aspiration-pneumonia-5-day3.png,91,CC BY-NC-SA,val
+case_71_figura1.png,200,,val
+case_72_RX-TORACE1.png,201,,train
+case_76_1-3.png,202,,train
+cavitating-pneumonia-4-day0-PA.png,92,CC BY-NC-SA,val
+cavitating-pneumonia-4-day28-PA.png,92,CC BY-NC-SA,val
+chlamydia-pneumonia-PA.png,90,CC BY-NC-SA,train
+ciaa199.pdf-001-a.png,60,,val
+ciaa199.pdf-001-b.png,61,,train
+covid-19-caso-70-1-PA.png,139,,val
+covid-19-caso-70-2-APS.png,139,,val
+covid-19-infection-exclusive-gastrointestinal-symptoms-pa.png,98,CC BY-NC-SA,train
+covid-19-pneumonia-101.png,203,CC BY-NC-SA,train
+covid-19-pneumonia-12.png,24,CC BY-NC-SA,train
+covid-19-pneumonia-14-PA.png,23,CC BY-NC-SA,train
+covid-19-pneumonia-15-PA.png,20,CC BY-NC-SA,train
+covid-19-pneumonia-19.png,75,CC BY-NC-SA,train
+covid-19-pneumonia-20-pa-on-admission.png,163,CC BY-NC-SA,train
+covid-19-pneumonia-20.png,163,CC BY-NC-SA,train
+covid-19-pneumonia-22-day1-pa.png,164,CC BY-NC-SA,train
+covid-19-pneumonia-22-day2-pa.png,164,CC BY-NC-SA,train
+covid-19-pneumonia-23-day1.png,132,CC BY-NC-SA,train
+covid-19-pneumonia-23-day3.png,132,CC BY-NC-SA,train
+covid-19-pneumonia-24-day12.png,116,CC BY-NC-SA,train
+covid-19-pneumonia-24-day6.png,116,CC BY-NC-SA,train
+covid-19-pneumonia-24-day7.png,116,CC BY-NC-SA,train
+covid-19-pneumonia-28.png,99,CC BY-NC-SA,train
+covid-19-pneumonia-2.png,21,CC BY-NC-SA,train
+covid-19-pneumonia-30-PA.png,93,CC BY-NC-SA,train
+covid-19-pneumonia-34.png,165,CC BY-NC-SA,train
+covid-19-pneumonia-35-1.png,167,CC BY-NC-SA,train
+covid-19-pneumonia-35-2.png,167,CC BY-NC-SA,train
+covid-19-pneumonia-38-pa.png,166,CC BY-NC-SA,train
+covid-19-pneumonia-40.png,145,CC BY-NC-SA,val
+covid-19-pneumonia-41-day-0.png,168,CC BY-NC-SA,train
+covid-19-pneumonia-41-day-2.png,168,CC BY-NC-SA,train
+covid-19-pneumonia-49-day4.png,143,CC BY-NC-SA,train
+covid-19-pneumonia-49-day8.png,143,CC BY-NC-SA,train
+covid-19-pneumonia-53.png,141,CC BY-NC-SA,train
+covid-19-pneumonia-58-day-10.png,173,CC BY-NC-SA,train
+covid-19-pneumonia-58-day-3.png,173,CC BY-NC-SA,train
+covid-19-pneumonia-58-day-7.png,173,CC BY-NC-SA,train
+covid-19-pneumonia-58-day-9.png,173,CC BY-NC-SA,train
+covid-19-pneumonia-58-prior.png,173,CC BY-NC-SA,train
+covid-19-pneumonia-7-PA.png,22,CC BY-NC-SA,train
+covid-19-pneumonia-93.png,204,CC BY-NC-SA,train
+covid-19-pneumonia-bilateral.png,176,CC BY-NC-SA,train
+covid-19-pneumonia-evolution-over-a-week-1-day0-PA.png,117,CC BY-NC-SA,val
+covid-19-pneumonia-evolution-over-a-week-1-day3.png,117,CC BY-NC-SA,val
+covid-19-pneumonia-evolution-over-a-week-1-day4.png,117,CC BY-NC-SA,val
+covid-19-pneumonia-evolution-over-a-week-1-day6.png,117,CC BY-NC-SA,val
+covid-19-pneumonia-progression-and-regression-day11.png,205,CC BY-NC-SA,train
+covid-19-pneumonia-progression-and-regression-day13.png,205,CC BY-NC-SA,train
+covid-19-pneumonia-progression-and-regression-day1.png,205,CC BY-NC-SA,train
+covid-19-pneumonia-progression-and-regression-day20.png,205,CC BY-NC-SA,train
+covid-19-pneumonia-progression-and-regression-day24.png,205,CC BY-NC-SA,train
+covid-19-pneumonia-progression-and-regression-day28.png,205,CC BY-NC-SA,train
+covid-19-pneumonia-progression-and-regression-day6.png,205,CC BY-NC-SA,train
+covid-19-pneumonia-rapidly-progressive-12-hours.png,96,CC BY-NC-SA,train
+covid-19-pneumonia-rapidly-progressive-3-days.png,96,CC BY-NC-SA,train
+covid-19-pneumonia-rapidly-progressive-admission.png,96,CC BY-NC-SA,train
+covid-19-rapidly-progressive-acute-respiratory-distress-syndrome-ards-admission.png,97,CC BY-NC-SA,train
+covid-19-rapidly-progressive-acute-respiratory-distress-syndrome-ards-day-1.png,97,CC BY-NC-SA,train
+covid-19-rapidly-progressive-acute-respiratory-distress-syndrome-ards-day-2.png,97,CC BY-NC-SA,train
+covid-19-rapidly-progressive-acute-respiratory-distress-syndrome-ards-day-3.png,97,CC BY-NC-SA,train
+extubation-13.png,196,,train
+extubation-1.png,196,,train
+extubation-4.png,196,,train
+extubation-8.png,196,,train
+fff49165-b22d-4bb4-b9d1-d5d62c52436c.annot.original.png,149,,train
+gr1_lrg-a.png,69,,train
+gr1_lrg-b.png,69,,train
+jkms-35-e79-g001-l-a.png,17,CC BY-NC-SA,train
+jkms-35-e79-g001-l-b.png,17,CC BY-NC-SA,train
+jkms-35-e79-g001-l-c.png,17,CC BY-NC-SA,train
+kjr-21-e24-g001-l-a.png,63,CC BY-NC-SA,train
+kjr-21-e24-g002-l-a.png,64,CC BY-NC-SA,train
+kjr-21-e24-g003-l-a.png,65,CC BY-NC-SA,train
+kjr-21-e25-g001-l-a.png,76,CC BY-NC-SA,val
+klebsiella-pneumonia-1.png,100,CC BY-NC-SA,val
+lancet-case2a.png,6,,train
+lancet-case2b.png,6,,train
+legionella-pneumonia-1.png,110,CC BY-NC-SA,train
+legionella-pneumonia-2.png,111,CC BY-NC-SA,train
+parapneumonic-effusion-1-PA.png,88,CC BY-NC-SA,train
+paving.png,194,,val
+pneumococcal-pneumonia-day0.png,87,CC BY-NC-SA,train
+pneumococcal-pneumonia-day35.png,87,CC BY-NC-SA,train
+pneumococcal-pneumonia-day7.png,87,CC BY-NC-SA,train
+pneumocystis-carinii-pneumonia-1-PA.png,105,CC BY-NC-SA,train
+pneumocystis-jiroveci-pneumonia-2.png,107,CC BY-NC-SA,train
+pneumocystis-jiroveci-pneumonia-4-PA.png,109,CC BY-NC-SA,train
+pneumocystis-jirovecii-pneumonia-2.png,108,CC BY-NC-SA,train
+pneumocystis-jirovecii-pneumonia-3-1.png,101,CC BY-NC-SA,train
+pneumocystis-jirovecii-pneumonia-3-2.png,101,CC BY-NC-SA,train
+pneumocystis-jirovecii-pneumonia-3-3.png,101,CC BY-NC-SA,train
+pneumocystis-pneumonia-12.png,106,CC BY-NC-SA,train
+pneumocystis-pneumonia-1.png,102,CC BY,val
+pneumocystis-pneumonia-2-PA.png,28,CC BY-NC-SA,train
+pneumocystis-pneumonia-8.png,104,CC BY-NC-SA,train
+pneumonia-7.png,30,CC BY-NC-SA,train
+post-intubuation-pneumomediastium-and-pneumothorax-background-covid-19-pneumonia-day1.png,142,CC BY-NC-SA,train
+post-intubuation-pneumomediastium-and-pneumothorax-background-covid-19-pneumonia-day6-1.png,142,CC BY-NC-SA,train
+post-intubuation-pneumomediastium-and-pneumothorax-background-covid-19-pneumonia-day6-2.png,142,CC BY-NC-SA,train
+post-intubuation-pneumomediastium-and-pneumothorax-background-covid-19-pneumonia-day7.png,142,CC BY-NC-SA,train
+radiol.2020200274.fig3d.png,161,,val
+right-upper-lobe-pneumonia-9-PA.png,89,CC BY-NC-SA,val
+ryct.2020003.fig2-a.png,160,,val
+ryct.2020003.fig2-b.png,160,,val
+streptococcus-pneumoniae-pneumonia-1.png,29,CC BY-NC-SA,train
+streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day0.png,31,CC BY-NC-SA,val
+streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day1.png,31,CC BY-NC-SA,val
+streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day2.png,31,CC BY-NC-SA,val
+streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day3.png,31,CC BY-NC-SA,val
+wong-0000.png,170,,train
+wong-0002.png,171,,val
+wong-0003.png,171,,val
+wong-0004.png,171,,val
+wong-0005.png,172,,train
+yxppt-2020-02-19_00-51-27_287214-day10.png,187,,train
+yxppt-2020-02-19_00-51-27_287214-day12.png,187,,train
+yxppt-2020-02-19_00-51-27_287214-day8.png,187,,train
