@@ -41,83 +41,7 @@ was used instead of NIH/CheXpert (those loaders are still in `medimg/data/prepar
 |6. React viewer + audit log|`frontend/src/App.jsx`, `service/app.py`, `service/db.py`|
 |7. Docker + limits/bias|`docker/`, `frontend/Dockerfile`, `docs/MODEL\\\_CARD.md`|
 
-## 
-
-## \## Model artifacts and DVC
-
-## 
-
-## Large model checkpoints are managed using \[DVC](https://dvc.org/) rather than Git. The actual model files are stored in a Google Drive-backed DVC remote.
-
-## 
-
-## The pretrained EfficientNet-B0 classifier checkpoint is tracked through:
-
-## 
-
-## ```text
-
-## trained\_models/cls\_best.pt.dvc
-
-## ```
-
-## 
-
-## \### Retrieve pretrained models
-
-## 
-
-## After cloning the repository:
-
-## 
-
-## ```bash
-
-## pip install "dvc\[gdrive]"
-
-## dvc pull
-
-## ```
-
-## 
-
-## This retrieves the DVC-tracked model artifacts into their expected local paths.
-
-## 
-
-## \*\*Important:\*\*
-
-## \- GitHub stores source code, documentation and DVC metadata.
-
-## \- Google Drive stores the actual model artifacts.
-
-## \- DVC remote access requires appropriate Google Drive authentication.
-
-## \- No model retraining is required to retrieve an existing checkpoint.
-
-## 
-
-## \### Model tracking
-
-## 
-
-## To track an existing model checkpoint:
-
-## 
-
-## ```bash
-
-## dvc add trained\_models/cls\_best.pt
-
-## dvc push
-
-## ```
-
-## 
-
-Commit the generated `.dvc` pointer file to Git, not the model binary.
-Quick start
----
+## Quick start
 
 ```bash
 python -m venv .venv \\\&\\\& source .venv/bin/activate
@@ -150,7 +74,7 @@ assets locally (offline machines).
 medimg/            data prep, transforms, models, Grad-CAM, DICOM I/O, training, evaluation, figures
 service/           FastAPI app, Orthanc client, worker, SQLite (append-only audit)
 frontend/          React + Vite viewer (nginx image for Docker)
-trained\_models/    DVC-managed model weights and training artifacts       (README inside)
+trained\\\_models/    saved weights, per-epoch logs, test predictions        (README inside)
 data/processed/    processed images + labels + split                     (README inside)
 metrics/           DVC metrics JSON
 docs/              RESULTS, MODEL\\\_CARD, ARCHITECTURE, API, figures, screenshots, PPTX, DOCX
