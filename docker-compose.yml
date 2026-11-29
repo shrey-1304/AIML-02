@@ -1,0 +1,45 @@
+services:
+  orthanc:
+    image: orthancteam/orthanc:latest
+    environment:
+      ORTHANC__NAME: "medimg-orthanc"
+      ORTHANC__STABLE_AGE: "5"               # StableStudy fires 5 s after the last instance
+      ORTHANC__AUTHENTICATION_ENABLED: "true"
+      ORTHANC__REGISTERED_USERS: '{"orthanc": "orthanc"}'
+      VERBOSE_ENABLED: "true"
+    ports:
+      - "8042:8042"   # REST + Orthanc Explorer web UI
+      - "4242:4242"   # DICOM C-STORE
+    volumes:
+      - orthanc-db:/var/lib/orthanc/db
+
+  service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+    environment:
+      ORTHANC_URL: http://orthanc:8042
+      ORTHANC_USER: orthanc
+      ORTHANC_PASSWORD: orthanc
+      MODEL_PATH: /app/trained_models/cls_best.pt
+      DATA_DIR: /app/var
+      POLL_SECONDS: "5"
+      ALLOW_UNTRAINED: "${ALLOW_UNTRAINED:-0}"
+    volumes:
+      - ./trained_models:/app/trained_models:ro
+      - service-data:/app/var
+    ports:
+      - "8000:8000"
+    depends_on:
+      - orthanc
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - service
+
+volumes:
+  orthanc-db:
+  service-data:

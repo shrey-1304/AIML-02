@@ -1,0 +1,11 @@
+# Runtime deps for the inference service container (torch installed separately, CPU wheel).
+monai>=1.3
+efficientnet_pytorch>=0.7.1
+numpy>=1.24
+pillow>=10.0
+pydicom>=3.0
+matplotlib>=3.7
+pyyaml>=6.0
+fastapi>=0.110
+uvicorn[standard]>=0.29
+requests>=2.31

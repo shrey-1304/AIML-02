@@ -1,0 +1,8 @@
+data/
+trained_models/
+var/
+.dvc/cache
+frontend/node_modules
+frontend/dist
+.venv
+**/__pycache__

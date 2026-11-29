@@ -1,0 +1,5 @@
+outs:
+- md5: 5b24f47a5905a37e08f9a3d5b284d906
+  size: 16352733
+  hash: md5
+  path: cls_best.pt

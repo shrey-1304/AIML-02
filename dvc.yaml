@@ -1,0 +1,44 @@
+stages:
+  prepare_cxr:
+    cmd: python -m medimg.data.prepare_cxr
+    deps:
+      - medimg/data/prepare_cxr.py
+      - medimg/labels.py
+      - ${data.raw_dir}
+    params:
+      - data
+    outs:
+      - ${data.processed_dir}:
+          cache: false
+
+  train_lung_seg:
+    cmd: python -m medimg.train_lung_seg
+    deps:
+      - medimg/train_lung_seg.py
+      - ${data.raw_dir}/annotations/lungVAE-masks
+    params:
+      - lung_seg
+    outs:
+      - data/processed/lung_seg:
+          cache: false
+      - trained_models/lung_unet.pt:
+          cache: false
+      - trained_models/lung_seg_training_log.json:
+          cache: false
+    metrics:
+      - metrics/lung_seg_metrics.json:
+          cache: false
+
+  train_seg:        # 3D MSD U-Net: run with `dvc repro train_seg` once Task09_Spleen is downloaded
+    frozen: true
+    cmd: python -m medimg.train_seg
+    deps:
+      - medimg/train_seg.py
+      - ${seg.task_dir}
+    params:
+      - seg
+    outs:
+      - models/seg_best.pt
+    metrics:
+      - metrics/seg_metrics.json:
+          cache: false

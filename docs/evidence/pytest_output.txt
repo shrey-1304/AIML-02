@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/medical-imaging-ai
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 11 items
+
+tests/test_dicom_io.py::test_roundtrip_keeps_shape_and_strips_identity PASSED [  9%]
+tests/test_dicom_io.py::test_monochrome1_is_inverted PASSED              [ 18%]
+tests/test_dicom_io.py::test_covid_cxr_label_mapping PASSED              [ 27%]
+tests/test_gradcam.py::test_cam_shape_and_range PASSED                   [ 36%]
+tests/test_gradcam.py::test_cam_works_inside_no_grad_and_for_chosen_class PASSED [ 45%]
+tests/test_gradcam.py::test_heatmap_rgba_resizes_and_alpha_tracks_activation PASSED [ 54%]
+tests/test_gradcam.py::test_efficientnet_backbone_supports_gradcam PASSED [ 63%]
+tests/test_service.py::test_engine_predicts_scores_and_heatmap PASSED    [ 72%]
+tests/test_service.py::test_engine_rejects_ct PASSED                     [ 81%]
+tests/test_service.py::test_worker_processes_once_and_is_idempotent PASSED [ 90%]
+tests/test_service.py::test_review_api_and_append_only_audit PASSED      [100%]
+
+============================== 11 passed in 4.45s ==============================

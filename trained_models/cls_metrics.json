@@ -1,0 +1,103 @@
+{
+  "model_version": "efficientnet_b0-20261129T082043Z",
+  "arch": "efficientnet_b0",
+  "test_images": 142,
+  "test_patients": 81,
+  "test_mean_auroc": 0.8341,
+  "best_val_mean_auroc": 0.7097,
+  "best_epoch": 3,
+  "per_class": {
+    "COVID-19": {
+      "auroc": 0.692,
+      "auroc_ci95": [
+        0.5838,
+        0.7871
+      ],
+      "threshold": 0.357,
+      "sensitivity": 0.5268,
+      "specificity": 0.7,
+      "test_positives": 112,
+      "test_negatives": 30
+    },
+    "Other viral": {
+      "auroc": 0.9291,
+      "auroc_ci95": [
+        0.8848,
+        0.9712
+      ],
+      "threshold": 0.6231,
+      "sensitivity": 1.0,
+      "specificity": 0.6879,
+      "test_positives": 1,
+      "test_negatives": 141
+    },
+    "Bacterial": {
+      "auroc": 0.8189,
+      "auroc_ci95": [
+        0.6233,
+        0.9674
+      ],
+      "threshold": 0.5425,
+      "sensitivity": 0.8,
+      "specificity": 0.7273,
+      "test_positives": 10,
+      "test_negatives": 132
+    },
+    "Fungal": {
+      "auroc": 0.8849,
+      "auroc_ci95": [
+        0.6286,
+        1.0
+      ],
+      "threshold": 0.5,
+      "sensitivity": 1.0,
+      "specificity": 0.2662,
+      "test_positives": 3,
+      "test_negatives": 139
+    },
+    "No pneumonia": {
+      "auroc": 0.8456,
+      "auroc_ci95": [
+        0.6918,
+        0.9708
+      ],
+      "threshold": 0.5,
+      "sensitivity": 1.0,
+      "specificity": 0.4779,
+      "test_positives": 6,
+      "test_negatives": 136
+    }
+  },
+  "subgroups": {
+    "sex=?": {
+      "n": 14,
+      "mean_auroc": 0.7917,
+      "covid_auroc": 0.75
+    },
+    "sex=F": {
+      "n": 55,
+      "mean_auroc": 0.7816,
+      "covid_auroc": 0.6202
+    },
+    "sex=M": {
+      "n": 73,
+      "mean_auroc": 0.8836,
+      "covid_auroc": 0.7459
+    },
+    "view=AP": {
+      "n": 49,
+      "mean_auroc": 0.7112,
+      "covid_auroc": 0.6769
+    },
+    "view=AP Supine": {
+      "n": 33,
+      "mean_auroc": 0.4516,
+      "covid_auroc": 0.4516
+    },
+    "view=PA": {
+      "n": 60,
+      "mean_auroc": 0.8049,
+      "covid_auroc": 0.6557
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "arch": "efficientnet_b0",
+  "seed": 42,
+  "params": {
+    "arch": "efficientnet_b0",
+    "epochs": 15,
+    "patience": 4,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "weight_decay": 1e-05,
+    "max_pos_weight": 20.0,
+    "num_workers": 0,
+    "max_train_samples": null,
+    "seed": 42
+  },
+  "train_images": 462,
+  "val_images": 53,
+  "best_epoch": 3,
+  "stopped_epoch": 7,
+  "best_val_mean_auroc": 0.70973,
+  "early_stopped": true,
+  "epochs": [
+    {
+      "epoch": 1,
+      "lr": 0.0002967221401100708,
+      "train_loss": 1.10951,
+      "val_loss": 0.91091,
+      "val_mean_auroc": 0.61497,
+      "val_auroc": {
+        "COVID-19": 0.354,
+        "Other viral": 0.9125,
+        "Bacterial": 0.5784,
+        "Fungal": null,
+        "No pneumonia": null
+      },
+      "seconds": 49.1
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0002870318186463901,
+      "train_loss": 0.93133,
+      "val_loss": 0.89286,
+      "val_mean_auroc": 0.61013,
+      "val_auroc": {
+        "COVID-19": 0.4635,
+        "Other viral": 0.8375,
+        "Bacterial": 0.5294,
+        "Fungal": null,
+        "No pneumonia": null
+      },
+      "seconds": 48.6
+    },
+    {
+      "epoch": 3,
+      "lr": 0.0002713525491562421,
+      "train_loss": 0.78618,
+      "val_loss": 0.89898,
+      "val_mean_auroc": 0.70973,
+      "val_auroc": {
+        "COVID-19": 0.5603,
+        "Other viral": 0.8042,
+        "Bacterial": 0.7647,
+        "Fungal": null,
+        "No pneumonia": null
+      },
+      "seconds": 47.5
+    },
+    {
+      "epoch": 4,
+      "lr": 0.00025036959095382875,
+      "train_loss": 0.57926,
+      "val_loss": 0.91808,
+      "val_mean_auroc": 0.6374,
+      "val_auroc": {
+        "COVID-19": 0.5825,
+        "Other viral": 0.7708,
+        "Bacterial": 0.5588,
+        "Fungal": null,
+        "No pneumonia": null
+      },
+      "seconds": 50.4
+    },
+    {
+      "epoch": 5,
+      "lr": 0.00022500000000000002,
+      "train_loss": 0.46472,
+      "val_loss": 1.13416,
+      "val_mean_auroc": 0.68497,
+      "val_auroc": {
+        "COVID-19": 0.6,
+        "Other viral": 0.7,
+        "Bacterial": 0.7549,
+        "Fungal": null,
+        "No pneumonia": null
+      },
+      "seconds": 47.3
+    },
+    {
+      "epoch": 6,
+      "lr": 0.00019635254915624213,
+      "train_loss": 0.39526,
+      "val_loss": 1.35765,
+      "val_mean_auroc": 0.56824,
+      "val_auroc": {
+        "COVID-19": 0.6175,
+        "Other viral": 0.6167,
+        "Bacterial": 0.4706,
+        "Fungal": null,
+        "No pneumonia": null
+      },
+      "seconds": 47.4
+    },
+    {
+      "epoch": 7,
+      "lr": 0.00016567926949014806,
+      "train_loss": 0.30448,
+      "val_loss": 1.27325,
+      "val_mean_auroc": 0.56811,
+      "val_auroc": {
+        "COVID-19": 0.619,
+        "Other viral": 0.6833,
+        "Bacterial": 0.402,
+        "Fungal": null,
+        "No pneumonia": null
+      },
+      "seconds": 47.4
+    }
+  ]
+}

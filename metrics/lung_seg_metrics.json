@@ -1,0 +1,8 @@
+{
+  "val_mean_dice": 0.9568,
+  "val_mean_iou": 0.9184,
+  "val_dice_min": 0.8456,
+  "val_dice_median": 0.961,
+  "val_images": 40,
+  "best_epoch": 33
+}

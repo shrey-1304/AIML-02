@@ -1,0 +1,8 @@
+Determinism check — two independent training runs (run A, run B) of `make train-cls` and `make train-seg`, 2026-11-29
+cls_training_log.json: per-epoch losses/metrics identical (excluding wall-clock seconds): True
+lung_seg_training_log.json: per-epoch losses/metrics identical (excluding wall-clock seconds): True
+cls_metrics.json: identical (excluding model_version timestamp): True
+lung_seg_metrics.json: identical (excluding model_version timestamp): True
+cls_best.pt: all 360 weight tensors bit-identical: True
+lung_unet.pt: all 63 weight tensors bit-identical: True
+test_predictions.csv identical: True

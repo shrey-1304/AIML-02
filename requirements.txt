@@ -1,0 +1,22 @@
+# Training + service + tests. Install torch first for your CUDA version:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.3
+torchvision>=0.18
+efficientnet_pytorch>=0.7.1   # EfficientNet-B0 + ImageNet weights (GitHub-hosted)
+monai[nibabel]>=1.3
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+pillow>=10.0
+pydicom>=3.0
+matplotlib>=3.7
+pyyaml>=6.0
+tqdm>=4.66
+fastapi>=0.110
+uvicorn[standard]>=0.29
+requests>=2.31
+dvc>=3.0
+matplotlib>=3.7
+# dev
+pytest>=8.0
+httpx>=0.27
