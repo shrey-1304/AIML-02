@@ -15,6 +15,7 @@ class Settings:
     orthanc_user: str = "orthanc"
     orthanc_password: str = "orthanc"
     model_path: str = "trained_models/cls_best.pt"
+    lung_seg_model_path: str = "trained_models/lung_unet.pt"
     data_dir: str = "var"
     poll_seconds: float = 5.0
     device: str = "cpu"
@@ -34,6 +35,7 @@ class Settings:
             orthanc_user=e("ORTHANC_USER", cls.orthanc_user),
             orthanc_password=e("ORTHANC_PASSWORD", cls.orthanc_password),
             model_path=e("MODEL_PATH", cls.model_path),
+	    lung_seg_model_path=e("LUNG_SEG_MODEL_PATH", cls.lung_seg_model_path),
             data_dir=e("DATA_DIR", cls.data_dir),
             poll_seconds=float(e("POLL_SECONDS", cls.poll_seconds)),
             device=e("DEVICE", cls.device),

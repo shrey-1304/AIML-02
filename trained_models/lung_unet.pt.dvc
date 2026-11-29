@@ -1,0 +1,5 @@
+outs:
+- md5: a469f496e6b03e8b0917e1ffc9f209fa
+  size: 6529648
+  hash: md5
+  path: lung_unet.pt

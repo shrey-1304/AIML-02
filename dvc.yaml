@@ -21,8 +21,6 @@ stages:
     outs:
       - data/processed/lung_seg:
           cache: false
-      - trained_models/lung_unet.pt:
-          cache: false
       - trained_models/lung_seg_training_log.json:
           cache: false
     metrics:

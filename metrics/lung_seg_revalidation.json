@@ -1,0 +1,7 @@
+{
+  "val_images": 40,
+  "mean_dice": 0.9568,
+  "mean_iou": 0.9184,
+  "min_dice": 0.8456,
+  "median_dice": 0.961
+}
