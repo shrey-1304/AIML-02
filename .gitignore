@@ -12,7 +12,4 @@ frontend/dist/
 .env
 # DVC local credentials
 .dvc/config.local
-/data/processed/cxr/
-/trained_models/lung_unet.pt
-/data/processed/lung_seg/images/
-/data/processed/lung_seg/masks/
+docs/demo/
